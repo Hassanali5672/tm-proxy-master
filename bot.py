@@ -4,7 +4,7 @@ import os
 
 TOKEN = os.getenv("TOKEN")
 SOURCE = -1001395363861
-TARGET = -1003904791130
+TARGET = -8658617364
 
 async def forward_proxy(update: Update, context):
     try:
